@@ -28,7 +28,7 @@
 <br>
 <br>
 
-### Total PRs merged - 97
+### Total PRs merged - 98
 
 ### CERN
 
@@ -185,18 +185,19 @@
 12. [chore(linuxaid-agents): bump linuxaid-cli images to v1.11.5](https://github.com/Obmondo/KubeAid/pull/454)
 13. [fix(velero): alert VeleroUnsuccessfulBackup on the newest success across daily and weekly backups](https://github.com/Obmondo/KubeAid/pull/455)
 14. [fix(velero): turn the weekly backup schedule on by default](https://github.com/Obmondo/KubeAid/pull/459)
+15. [ci: run the Prometheus rule tests that never ran, fix broken alerts they exposed](https://github.com/Obmondo/KubeAid/pull/573)
 
 **Obmondo/LinuxAid**
 
-15. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
+16. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
 
 **Obmondo/linuxaid-cli**
 
-16. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
+17. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
 
 **Obmondo/kubeaid-cli**
 
-17. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
+18. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
 
 ### VictoriaMetrics
 
