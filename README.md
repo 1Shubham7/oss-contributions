@@ -28,7 +28,7 @@
 <br>
 <br>
 
-### Total PRs merged - 99
+### Total PRs merged - 100
 
 ### CERN
 
@@ -187,18 +187,19 @@
 14. [fix(velero): turn the weekly backup schedule on by default](https://github.com/Obmondo/KubeAid/pull/459)
 15. [ci: run the Prometheus rule tests that never ran, fix broken alerts they exposed](https://github.com/Obmondo/KubeAid/pull/573)
 16. [fix(kube-prometheus): disable gzip network compressers && raise the default Grafana memory limit to 512Mi](https://github.com/Obmondo/KubeAid/pull/602)
+17. [Fix/version checker cache interval and cpu limit](https://github.com/Obmondo/KubeAid/pull/608)
 
 **Obmondo/LinuxAid**
 
-17. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
+18. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
 
 **Obmondo/linuxaid-cli**
 
-18. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
+19. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
 
 **Obmondo/kubeaid-cli**
 
-19. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
+20. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
 
 ### VictoriaMetrics
 
