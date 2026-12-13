@@ -28,7 +28,7 @@
 <br>
 <br>
 
-### Total PRs merged - 101
+### Total PRs merged - 102
 
 ### CERN
 
@@ -201,6 +201,7 @@
 **Obmondo/kubeaid-cli**
 
 21. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
+22. [Docs including setup docs like single host k8s setup are incorrectly placed](https://github.com/Obmondo/kubeaid-cli/pull/140)
 
 ### VictoriaMetrics
 
