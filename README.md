@@ -28,7 +28,7 @@
 <br>
 <br>
 
-### Total PRs merged - 109
+### Total PRs merged - 110
 
 ### CERN
 
@@ -196,19 +196,20 @@
 23. [feat: enable vuls dictionary db refresh - so CVE and fixes are latest every day](https://github.com/Obmondo/KubeAid/pull/665)
 24. [chore(kubeaid-addons): remove the Grafana OnCall network policies](https://github.com/Obmondo/KubeAid/pull/708)
 25. [Fix/kubeaid addons harbor keycloak netpols](https://github.com/Obmondo/KubeAid/pull/716)
+26. [fix(kubeaid-addons): allow DNS in the CNPG Postgres policy](https://github.com/Obmondo/KubeAid/pull/722)
 
 **Obmondo/LinuxAid**
 
-26. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
+27. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
 
 **Obmondo/linuxaid-cli**
 
-27. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
+28. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
 
 **Obmondo/kubeaid-cli**
 
-28. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
-29. [Docs including setup docs like single host k8s setup are incorrectly placed](https://github.com/Obmondo/kubeaid-cli/pull/140)
+29. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
+30. [Docs including setup docs like single host k8s setup are incorrectly placed](https://github.com/Obmondo/kubeaid-cli/pull/140)
 
 ### VictoriaMetrics
 
