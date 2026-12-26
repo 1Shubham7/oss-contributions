@@ -28,7 +28,7 @@
 <br>
 <br>
 
-### Total PRs merged - 102
+### Total PRs merged - 103
 
 ### CERN
 
@@ -188,20 +188,21 @@
 15. [ci: run the Prometheus rule tests that never ran, fix broken alerts they exposed](https://github.com/Obmondo/KubeAid/pull/573)
 16. [fix(kube-prometheus): disable gzip network compressers && raise the default Grafana memory limit to 512Mi](https://github.com/Obmondo/KubeAid/pull/602)
 17. [Fix/version checker cache interval and cpu limit](https://github.com/Obmondo/KubeAid/pull/608)
-18. [fix(openvox): run the OpenVox server on 8.19.0](https://github.com/Obmondo/KubeAid/pull/646)
+18. [Docs: node kernel and packages upgrade guide](https://github.com/Obmondo/KubeAid/pull/618)
+19. [fix(openvox): run the OpenVox server on 8.19.0](https://github.com/Obmondo/KubeAid/pull/646)
 
 **Obmondo/LinuxAid**
 
-19. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
+20. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
 
 **Obmondo/linuxaid-cli**
 
-20. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
+21. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
 
 **Obmondo/kubeaid-cli**
 
-21. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
-22. [Docs including setup docs like single host k8s setup are incorrectly placed](https://github.com/Obmondo/kubeaid-cli/pull/140)
+22. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
+23. [Docs including setup docs like single host k8s setup are incorrectly placed](https://github.com/Obmondo/kubeaid-cli/pull/140)
 
 ### VictoriaMetrics
 
