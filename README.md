@@ -28,7 +28,7 @@
 <br>
 <br>
 
-### Total PRs merged - 105
+### Total PRs merged - 106
 
 ### CERN
 
@@ -192,19 +192,20 @@
 19. [docs(argo-cd): fix OutOfSync when a Kyverno policy rewrites an image](https://github.com/Obmondo/KubeAid/pull/643)
 20. [fix(openvox): run the OpenVox server on 8.19.0](https://github.com/Obmondo/KubeAid/pull/646)
 21. [docs(keycloakx): document the kc-admin-api scope for Admin API clients](https://github.com/Obmondo/KubeAid/pull/651)
+22. [write vuls dictionary helm unittest instead of test scripts](https://github.com/Obmondo/KubeAid/pull/661)
 
 **Obmondo/LinuxAid**
 
-22. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
+23. [add SECURITY.md for CRA compliant private reporting](https://github.com/Obmondo/LinuxAid/pull/126)
 
 **Obmondo/linuxaid-cli**
 
-23. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
+24. [ci(release): drop runs-on from the jobs that call the shared build-image workflow](https://github.com/Obmondo/linuxaid-cli/pull/26)
 
 **Obmondo/kubeaid-cli**
 
-24. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
-25. [Docs including setup docs like single host k8s setup are incorrectly placed](https://github.com/Obmondo/kubeaid-cli/pull/140)
+25. [fix(hetzner): let sealed-secrets adopt the pre-created cloud-credentials secret](https://github.com/Obmondo/kubeaid-cli/pull/126)
+26. [Docs including setup docs like single host k8s setup are incorrectly placed](https://github.com/Obmondo/kubeaid-cli/pull/140)
 
 ### VictoriaMetrics
 
